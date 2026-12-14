@@ -109,15 +109,15 @@ end)
 
 --These base stats and level stats need to be added and balanced. Miner and Drifter would be good to look at
 grappler:set_stats_base({
-    health = 10000,
+    health = 120,
     damage = 11,
-    regen = 0.011
+    regen = 0.015
 })
 
 grappler:set_stats_level({
     health = 36,
     damage = 3,
-    regen = 0.001,
+    regen = 0.0015,
     armor = 2,
 })
 
