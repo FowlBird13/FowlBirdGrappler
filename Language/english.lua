@@ -4,11 +4,11 @@ return {
             name = "Grappler",
             nameUpper = "GRAPPLER",
             description = "The Grappler is a fierce melee fighter and expert acrobat. While <y>airborn</c>, the Grappler's abilities gain new properties becoming more powerful. Use tools like <y>Cosmetic Flip</c> and <y>Brutal Belay</c> to stay above foes. When enemies are low, bounce on top of them with <y>Rapid Whip</c> to maintain height.",
-            endQuote = "...and soooooooooooo",
-            story = "",
-            id = "",
-            departure = "",
-            arrival = ""
+            endQuote = "...and so they left, wondering when FowlBird would finally finish working on them",
+            story = "Ha! You thought there'd be lore!?",
+            id = "1",
+            departure = "Somewhere sometime",
+            arrival = "Anywhere anytime"
         }
     },
     skill = {
