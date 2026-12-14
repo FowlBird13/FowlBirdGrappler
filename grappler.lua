@@ -239,9 +239,9 @@ Callback.add(special.on_activate, function(actor, skill, slot)
 	local player = Player.get_local()
     --These two states were switched to better gameplay coherence
     if Util.bool(actor.free) and player:control("down", 0) then
-	    actor:set_state(stateSpecial)
+	    actor:set_state(stateSpecialAir)
     else
-        actor:set_state(stateSpecialAir)
+        actor:set_state(stateSpecial)
     end
 end)
 

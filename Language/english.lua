@@ -22,11 +22,11 @@ return {
         },
         grapplerC = {
             name = "<g>Acrobatic Mantle</c>",
-            description = "<y>Stun</c> the first enemy hit and <b>dash</c> toward them dealing <y>500% damage</c> before <b>flipping into the air.</c>"
+            description = "<y>Stun</c> the first enemy hit and <b>dash</c> toward them dealing <y>500% damage</c> before <b>flipping into the air.</c> \n<g>AERIAL</c> - <r>COSMETIC</c> Slam into the ground dealing <y>0% damage</c>"
         },
         grapplerV = {
             name = "<g>Cosmetic Flip</c>",
-            description = "<b>Flip</c> backwards gaining horizontal and vertical momentum.\n<g>AERIAL</c> - <b>Dash downwards</c> and create a <y>shockwave</c> for <y>0.00001% damage</c> that <b>throws enemies</c> into the air."
+            description = "<b>Flip</c> backwards gaining horizontal and vertical momentum.\n<g>AERIAL</c> - Stun airborn enemies and rapidly bounce between them dealing <y>200% damage</c>"
         }
     }
 }
