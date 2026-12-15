@@ -3,7 +3,7 @@ Adds The Grappler as a playable survivor.
 
 **This mod is very barebones and buggy.** I created this a few months ago with the original intent being to add a simple character with aerial combat mechanic. The parasitic demon known as Scope Creep possessed me during the process and forced me to keep adding new features and changes until I burned out. The mod may never be "done" but it's in a playable state and won't crash your game (I think) if you want to try it.
 
-The survivor has two movesets that share cooldowns. The first set of moves can be used like any normal survivor. To access the second set of moves, the Grappler must be both airborn and you must be holding Down when you activate a special. (The exception to this is the primary skill which uses charges collected from kills mechanic.)
+The survivor has two movesets that share cooldowns. The first set of moves can be used like any normal survivor. To access the second set of moves, the Grappler must be both airborn and you must be holding Down when you activate a special. (The exception to this is the primary skill which uses charges collected from kills.)
 
 **Stuff to know**
 - There may be terrain clipping for both enemies and the Grappler.
